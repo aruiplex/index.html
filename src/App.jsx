@@ -105,8 +105,8 @@ export default function App() {
 
       </div>
       <div className="mt-8 text-center">
-        <h1 className="text-3xl md:text-4xl font-bold text-white">Aruix Personal Website</h1>
-        <p className="text-lg text-gray-400 mt-2">Bye</p>
+        <h1 className="text-3xl md:text-4xl font-bold text-white">Aruix Website</h1>
+        <p className="text-lg text-gray-400 mt-2">❤️YX</p>
       </div>
     </main>
   );
